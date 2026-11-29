@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:57:50.228904+00:00",
+  "generated_at": "2026-11-29T19:44:30.032242+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -48,8 +48,8 @@
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
-      "received": 7,
-      "added": 4
+      "received": 26,
+      "added": 0
     },
     {
       "name": "peasoft/NoMoreWalls",
