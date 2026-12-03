@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:06:36.179300+00:00",
+  "generated_at": "2026-12-03T08:35:39.263610+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1764,
-      "added": 577
+      "received": 1753,
+      "added": 564
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -63,7 +63,7 @@
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
       "ok": true,
       "received": 3646,
-      "added": 3131
+      "added": 3132
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
