@@ -4207,113 +4207,80 @@ proxies:
   type: vless
   udp: true
   uuid: 33ba1733-297d-4418-aa6e-be9e70054662
-- name: 🇳🇱 The Netherlands/Haarlem [GH:MatinGhanbari/v2ray-conf]
+- name: 🇺🇸 United States [TG]
   type: vless
-  server: 51.158.206.26
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-- name: 🇸🇪 Sweden/Stockholm [TG]
-  type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
+  server: 47.253.226.114
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  client-fingerprint: firefox
-- name: 🇺🇸 United States/Chicago [TG]
-  type: vless
-  server: 67.220.73.204
-  port: 16016
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: www.apple.com
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: 48050fab
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
   client-fingerprint: chrome
-- name: 🇦🇪 United Arab Emirates [TG]
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: glyphs.larchstatic.com
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  client-fingerprint: safari
-- name: 🇫🇷 France/Paris [TG]
-  type: vless
-  server: 172.99.189.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-- name: 🇩🇪 Germany/Frankfurt am Main [GH:barry-far/V2ray-config]
-  type: vmess
-  server: avgobeat.org
+- name: 🇺🇸 United States/San Francisco [GH:barry-far/V2ray-config]
+  type: trojan
+  server: 188.114.97.0
   port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
+  password: e7TTceggMwUMg+aFN:F4
   udp: true
-  tls: true
-  servername: avgobeat.org
+  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
   network: ws
   ws-opts:
-    path: /linkvws
+    path: /tr/K6yFgCX8e93ySqOO4K
     headers:
-      Host: avgobeat.org
-- name: 🇦🇪 United Arab Emirates [GH:Surfboardv2ray/TGParse]
-  type: hysteria2
-  server: 128.254.186.38
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  udp: true
-  sni: mother-earth.fyi
-- name: 🇬🇧 United Kingdom [GH:SoliSpirit/v2ray-configs]
-  type: ss
-  server: 82.38.31.165
+      Host: apkd964o1oghltghht0l0of.pages.dev
+- name: 🇯🇵 Japan/Tokyo [GH:barry-far/V2ray-config]
+  type: tuic
+  server: 104.105.139.38
   port: 443
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  cipher: chacha20-ietf-poly1305
+  uuid: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
+  password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
   udp: true
-- name: 🇬🇧 United Kingdom/City of London [TG]
-  type: ss
-  server: 66.163.117.245
+  congestion-controller: bbr
+  alpn:
+  - h3
+- name: 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
+  type: tuic
+  server: 04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net
   port: 443
-  password: n87cM0Lv7Y3T
-  cipher: chacha20-ietf-poly1305
+  uuid: c11ff50c-f582-11ee-94df-f23c9164ca5d
+  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
   udp: true
-- name: '🇬🇧 United Kingdom/City of London [TG] #2'
+  congestion-controller: bbr
+  alpn:
+  - h3
+- name: 🌍 Seychelles [GH:Pawdroid/Free-servers]
+  type: vless
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
+- name: 🇬🇧 United Kingdom/Manchester [GH:MatinGhanbari/v2ray-conf]
   type: ss
-  server: 13.135.66.202
+  server: 141.98.101.181
   port: 443
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  cipher: 2022-blake3-chacha20-poly1305
+  password: shadowsocks
+  cipher: aes-128-gcm
   udp: true
+- name: 🇺🇸 United States/Los Angeles [GH:barry-far/V2ray-config]
+  type: tuic
+  server: 179.254.94.184
+  port: 8444
+  uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8
+  password: bcbc51ba0a32e30cfd675ebfe9116db2
+  udp: true
+  congestion-controller: bbr
+  alpn:
+  - h3
 - name: SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   type: ss
   server: 144.217.164.29
@@ -4746,6 +4713,53 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
+- type: vmess
+  name: 🇺🇸_US_美国_IPV4 (5)
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: '@DeltaKroneckerGithub_3021_IPV4'
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -5205,16 +5219,13 @@ proxy-groups:
   - vless-2105177612
   - vless-2078010007
   - vless-2097515873
-  - 🇳🇱 The Netherlands/Haarlem [GH:MatinGhanbari/v2ray-conf]
-  - 🇸🇪 Sweden/Stockholm [TG]
-  - 🇺🇸 United States/Chicago [TG]
-  - 🇦🇪 United Arab Emirates [TG]
-  - 🇫🇷 France/Paris [TG]
-  - 🇩🇪 Germany/Frankfurt am Main [GH:barry-far/V2ray-config]
-  - 🇦🇪 United Arab Emirates [GH:Surfboardv2ray/TGParse]
-  - 🇬🇧 United Kingdom [GH:SoliSpirit/v2ray-configs]
-  - 🇬🇧 United Kingdom/City of London [TG]
-  - '🇬🇧 United Kingdom/City of London [TG] #2'
+  - 🇺🇸 United States [TG]
+  - 🇺🇸 United States/San Francisco [GH:barry-far/V2ray-config]
+  - 🇯🇵 Japan/Tokyo [GH:barry-far/V2ray-config]
+  - 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
+  - 🌍 Seychelles [GH:Pawdroid/Free-servers]
+  - 🇬🇧 United Kingdom/Manchester [GH:MatinGhanbari/v2ray-conf]
+  - 🇺🇸 United States/Los Angeles [GH:barry-far/V2ray-config]
   - SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   - VMESS-未知>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-547.rtxconfigz.shop:8080
   - VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443
@@ -5253,6 +5264,9 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
+  - 🇺🇸_US_美国_IPV4 (5)
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
 - name: PROXY
   type: select
   proxies:
@@ -5710,16 +5724,13 @@ proxy-groups:
   - vless-2105177612
   - vless-2078010007
   - vless-2097515873
-  - 🇳🇱 The Netherlands/Haarlem [GH:MatinGhanbari/v2ray-conf]
-  - 🇸🇪 Sweden/Stockholm [TG]
-  - 🇺🇸 United States/Chicago [TG]
-  - 🇦🇪 United Arab Emirates [TG]
-  - 🇫🇷 France/Paris [TG]
-  - 🇩🇪 Germany/Frankfurt am Main [GH:barry-far/V2ray-config]
-  - 🇦🇪 United Arab Emirates [GH:Surfboardv2ray/TGParse]
-  - 🇬🇧 United Kingdom [GH:SoliSpirit/v2ray-configs]
-  - 🇬🇧 United Kingdom/City of London [TG]
-  - '🇬🇧 United Kingdom/City of London [TG] #2'
+  - 🇺🇸 United States [TG]
+  - 🇺🇸 United States/San Francisco [GH:barry-far/V2ray-config]
+  - 🇯🇵 Japan/Tokyo [GH:barry-far/V2ray-config]
+  - 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
+  - 🌍 Seychelles [GH:Pawdroid/Free-servers]
+  - 🇬🇧 United Kingdom/Manchester [GH:MatinGhanbari/v2ray-conf]
+  - 🇺🇸 United States/Los Angeles [GH:barry-far/V2ray-config]
   - SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   - VMESS-未知>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-547.rtxconfigz.shop:8080
   - VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443
@@ -5758,5 +5769,8 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
+  - 🇺🇸_US_美国_IPV4 (5)
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
 rules:
 - MATCH,PROXY
